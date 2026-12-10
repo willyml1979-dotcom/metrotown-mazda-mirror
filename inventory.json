@@ -1,7 +1,7 @@
 {
   "dealership": "Metrotown Mazda",
-  "generated_at": "2026-11-18T15:57:56",
-  "vehicle_count": 233,
+  "generated_at": "2026-12-10T04:18:07",
+  "vehicle_count": 231,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1342,25 +1342,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Mazda Mazda3",
-      "vin": "3MZBM1V73GM242441",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/1ade33faf93d.html",
-      "year": 2016,
+      "name": "2017 Mazda CX-5",
+      "vin": "JM3KFBDL5H0170297",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/69581865e763.html",
+      "year": 2017,
       "make": "Mazda",
-      "model": "Mazda3",
+      "model": "CX-5",
       "condition": "used",
-      "price": 13603.0,
+      "price": 23603.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mazda Mazda3",
-      "vin": "JM1BN1U75J1171197",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/1d5b2a01c997.html",
-      "year": 2018,
+      "name": "2017 Mazda CX-5",
+      "vin": "JM3KFBDL1H0172144",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/4b66504141e3.html",
+      "year": 2017,
       "make": "Mazda",
-      "model": "Mazda3",
+      "model": "CX-5",
       "condition": "used",
-      "price": 14603.0,
+      "price": 21603.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Mazda CX-3",
+      "vin": "JM1DKFC77H0170164",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/4b8acb241d5a.html",
+      "year": 2017,
+      "make": "Mazda",
+      "model": "CX-3",
+      "condition": "used",
+      "price": 17598.0,
       "price_currency": "CAD"
     },
     {
@@ -1371,29 +1382,73 @@
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 26603.0,
+      "price": 23698.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Mazda CX-30",
-      "vin": "3MVDMBCL7LM105514",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/ada95184599a.html",
-      "year": 2020,
+      "name": "2019 Mazda Mazda3",
+      "vin": "JM1BPBCMXK1114731",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/62f2b1365a2f.html",
+      "year": 2019,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 21603.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Mazda CX-3",
+      "vin": "JM1DKFC74K1457382",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/1fc0b00dddfe.html",
+      "year": 2019,
+      "make": "Mazda",
+      "model": "CX-3",
+      "condition": "used",
+      "price": 19603.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Mazda CX-30",
+      "vin": "3MVDMBDL0MM261278",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/a0bf49c5ed65.html",
+      "year": 2021,
       "make": "Mazda",
       "model": "CX-30",
       "condition": "used",
-      "price": 24399.0,
+      "price": 25998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mazda CX-5",
-      "vin": "JM3KFBDM5M1128757",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/5b43f21d5082.html",
+      "name": "2021 Toyota Highlander Hybrid",
+      "vin": "5TDGBRCH0MS526002",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/cb79a1fe0807.html",
       "year": 2021,
-      "make": "Mazda",
-      "model": "CX-5",
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
       "condition": "used",
-      "price": 28600.0,
+      "price": 47998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mazda Mazda3 Sport",
+      "vin": "JM1BPBLL9N1511374",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/610d26e20e3c.html",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 22895.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mazda MX-30 EV",
+      "vin": "JM1DRACB4N0101334",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/c9656c58ffe5.html",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "MX-30 EV",
+      "condition": "used",
+      "price": 16998.0,
       "price_currency": "CAD"
     },
     {
@@ -1404,18 +1459,7 @@
       "make": "Ram",
       "model": "RAM 1500 Classic Quad Cab 4x4 (DS)",
       "condition": "used",
-      "price": 29998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda CX-30",
-      "vin": "3MVDMBCM1PM556940",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/5a0d576b6f2e.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 26998.0,
+      "price": 27498.0,
       "price_currency": "CAD"
     },
     {
@@ -1426,29 +1470,18 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 27603.0,
+      "price": 26498.0,
       "price_currency": "CAD"
     },
     {
       "name": "2023 Mazda CX-5",
-      "vin": "JM3KFBDM1P0210558",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/6072dfb287d4.html",
+      "vin": "JM3KFBDY9P0219544",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/9cb6fb9a8492.html",
       "year": 2023,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 32603.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda CR-V Hybrid",
-      "vin": "2HKRS6H94RH222998",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/51c748448996.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "CR-V Hybrid",
-      "condition": "used",
-      "price": 39798.0,
+      "price": 31603.0,
       "price_currency": "CAD"
     },
     {
@@ -1459,73 +1492,40 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBCM3R0356612",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/8219d549e79d.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 30998.0,
+      "price": 22898.0,
       "price_currency": "CAD"
     },
     {
       "name": "2024 Mazda CX-50",
-      "vin": "7MMVABDY9RN187303",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/09c0215b0d8e.html",
+      "vin": "7MMVABDY5RN186021",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/d60a2c879270.html",
       "year": 2024,
       "make": "Mazda",
       "model": "CX-50",
       "condition": "used",
-      "price": 38500.0,
+      "price": 36603.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBEY0R0396789",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/3bfbca04ec57.html",
+      "name": "2024 Mazda CX-50",
+      "vin": "7MMVABDM7RN193386",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/7b739f0d3b59.html",
       "year": 2024,
       "make": "Mazda",
-      "model": "CX-5",
+      "model": "CX-50",
       "condition": "used",
-      "price": 37603.0,
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBDY8R0399568",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/76e289238c64.html",
+      "name": "2024 Mazda CX-50",
+      "vin": "7MMVABDM1RN182660",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/d16db49b0823.html",
       "year": 2024,
       "make": "Mazda",
-      "model": "CX-5",
+      "model": "CX-50",
       "condition": "used",
       "price": 35603.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-5",
-      "vin": "JM3KFBCL6R0422111",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/2be9bfca3b1f.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 31603.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda Mazda3 Sport",
-      "vin": "JM1BPBMM8S1786558",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/b326d746219a.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "used",
-      "price": 31998.0,
       "price_currency": "CAD"
     },
     {
@@ -1536,18 +1536,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 29398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-50",
-      "vin": "7MMVABDY8SN357978",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/c327c45bcfcb.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-50",
-      "condition": "used",
-      "price": 43999.0,
+      "price": 26998.0,
       "price_currency": "CAD"
     },
     {
@@ -1558,18 +1547,7 @@
       "make": "Mazda",
       "model": "CX-50",
       "condition": "used",
-      "price": 37598.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30",
-      "vin": "3MVDMBCM7SM762238",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/9db2c5c12577.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 31398.0,
+      "price": 36998.0,
       "price_currency": "CAD"
     },
     {
@@ -1580,7 +1558,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 35003.0,
+      "price": 34495.0,
       "price_currency": "CAD"
     },
     {
