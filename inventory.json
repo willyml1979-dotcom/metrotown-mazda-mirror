@@ -1,7 +1,7 @@
 {
   "dealership": "Metrotown Mazda",
-  "generated_at": "2026-12-10T04:18:07",
-  "vehicle_count": 231,
+  "generated_at": "2026-12-10T04:58:55",
+  "vehicle_count": 223,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -11,14 +11,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/5d8ba4bdf9de.html",
       "condition": "new",
       "price": 50782.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2025 CX-70 Plug-In Hybrid GT",
-      "vin": "JM3KJDHA8S1128582",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/aa8ecf35c60c.html",
-      "condition": "new",
-      "price": 54232.0,
       "price_currency": "CAD"
     },
     {
@@ -91,14 +83,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/0d8bfae05e84.html",
       "condition": "new",
       "price": 31932.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-70 Mild Hybrid GT-P",
-      "vin": "JM3KJDHCXT1204094",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/f25168840b3b.html",
-      "condition": "new",
-      "price": 60082.0,
       "price_currency": "CAD"
     },
     {
@@ -190,14 +174,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA3T0101461",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/6d4554a4904b.html",
-      "condition": "new",
-      "price": 46832.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GX",
       "vin": "JM3KMAHA1T0103603",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/437bc618c896.html",
@@ -230,14 +206,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-70 Mild Hybrid GT",
-      "vin": "JM3KJDHD3T1206956",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/38a1093c02b2.html",
-      "condition": "new",
-      "price": 55482.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GX",
       "vin": "JM3KMAHA7T0119045",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/7afe380734ee.html",
@@ -251,14 +219,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/592c6837bdec.html",
       "condition": "new",
       "price": 41582.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA1T0119926",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/849784709c1a.html",
-      "condition": "new",
-      "price": 46632.0,
       "price_currency": "CAD"
     },
     {
@@ -278,14 +238,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA0T0123914",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/ecce09cd59c7.html",
-      "condition": "new",
-      "price": 41582.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMCHA8T0119745",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/e8e5983652f4.html",
@@ -299,14 +251,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/887bb66e3936.html",
       "condition": "new",
       "price": 38582.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA6T0113331",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/2c05ecbf0f11.html",
-      "condition": "new",
-      "price": 44832.0,
       "price_currency": "CAD"
     },
     {
@@ -342,22 +286,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL5TM146447",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/a192d90ae497.html",
-      "condition": "new",
-      "price": 41332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL4TM145337",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/85d0d0cda2dd.html",
-      "condition": "new",
-      "price": 41332.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
       "vin": "JM3KKDHA7T1389460",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/1ebbbdc87908.html",
@@ -371,14 +299,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/1cf348a0e7a3.html",
       "condition": "new",
       "price": 38682.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHD3T1390549",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/dfbeb695a5a4.html",
-      "condition": "new",
-      "price": 57232.0,
       "price_currency": "CAD"
     },
     {
@@ -427,14 +347,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/a2f7255aa3c9.html",
       "condition": "new",
       "price": 41832.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
-      "vin": "JM3KKDHA6T1395444",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/fcf13c79612b.html",
-      "condition": "new",
-      "price": 62982.0,
       "price_currency": "CAD"
     },
     {
@@ -527,26 +439,10 @@
     },
     {
       "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA0T0161143",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/0417718e2817.html",
-      "condition": "new",
-      "price": 41332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA3T0162531",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/12d3c82823e3.html",
       "condition": "new",
       "price": 41732.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-70 Mild Hybrid GT-P",
-      "vin": "JM3KJDHC5T1211020",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/d6de3db6fc2f.html",
-      "condition": "new",
-      "price": 59682.0,
       "price_currency": "CAD"
     },
     {
@@ -734,14 +630,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHDXT1407380",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/684c8257469d.html",
-      "condition": "new",
-      "price": 57232.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-90 Plug-In Hybrid Signature",
       "vin": "JM3KKEHA5T1407606",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/4ebd50f40979.html",
@@ -806,22 +694,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHD5T1410140",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/5140f2ea6117.html",
-      "condition": "new",
-      "price": 56832.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA5T0193313",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/1fc20229d360.html",
-      "condition": "new",
-      "price": 41832.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA5T0195109",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/08910ead5b1b.html",
@@ -859,14 +731,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/fcd0abecb601.html",
       "condition": "new",
       "price": 49582.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GX",
-      "vin": "JM3KMAHA6T0193623",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/f927e3b0be06.html",
-      "condition": "new",
-      "price": 38182.0,
       "price_currency": "CAD"
     },
     {
@@ -974,25 +838,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA6T0200298",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/85a28dc61571.html",
-      "condition": "new",
-      "price": 41632.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMDHA3T0214266",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/4eb79b1ab545.html",
-      "condition": "new",
-      "price": 49132.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA8T0217518",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/b0d034fbb295.html",
       "condition": "new",
       "price": 49132.0,
       "price_currency": "CAD"
@@ -1038,27 +886,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA5T0219348",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/8de4f4c3f65c.html",
-      "condition": "new",
-      "price": 44332.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA4T0223417",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/c598d4a674f2.html",
       "condition": "new",
       "price": 41332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA3T0224364",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/ac26fe4658ab.html",
-      "condition": "new",
-      "price": 41632.0,
       "price_currency": "CAD"
     },
     {
@@ -1083,22 +915,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/12fb8bb1b627.html",
       "condition": "new",
       "price": 44282.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA6T0236637",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/e3a92ae568a3.html",
-      "condition": "new",
-      "price": 41332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA1T0228130",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/7be25149351a.html",
-      "condition": "new",
-      "price": 44632.0,
       "price_currency": "CAD"
     },
     {
@@ -1174,14 +990,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GX",
-      "vin": "3MVDMBBL0TM243493",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/b1f6c569d711.html",
-      "condition": "new",
-      "price": 31932.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-90 Mild Hybrid GS-L",
       "vin": "JM3KKCHD4T1423956",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/0e8f6de44d48.html",
@@ -1203,14 +1011,6 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/8a4de27c0d0c.html",
       "condition": "new",
       "price": 41632.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHAXT0240156",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/244183ff7707.html",
-      "condition": "new",
-      "price": 41332.0,
       "price_currency": "CAD"
     },
     {
@@ -1339,6 +1139,134 @@
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/faf9d9bd9385.html",
       "condition": "new",
       "price": 42532.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2024 CX-90 Hybrid Signature",
+      "vin": "JM3KKEHC0R1154320",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/607610257c8b.html",
+      "condition": "new",
+      "price": 47933.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA4V0254482",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/648d7f199d9c.html",
+      "condition": "new",
+      "price": 45932.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHA4V0253939",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/eb133c801dd0.html",
+      "condition": "new",
+      "price": 42832.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHAXV0253325",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/2e06e6a06728.html",
+      "condition": "new",
+      "price": 39832.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA5V0252308",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/88735099d11f.html",
+      "condition": "new",
+      "price": 39932.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHA8V0254852",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/02548c8c9979.html",
+      "condition": "new",
+      "price": 42832.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS Kuro",
+      "vin": "3MVDMBCL7TM247409",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/676d0436e1c7.html",
+      "condition": "new",
+      "price": 37332.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCL8TM247600",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/11654f60d2fb.html",
+      "condition": "new",
+      "price": 34832.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS Kuro",
+      "vin": "3MVDMBCL9TM246861",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/abf639e41b1b.html",
+      "condition": "new",
+      "price": 37332.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GX",
+      "vin": "3MVDMBBL4TM246381",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/1e9da3084dbf.html",
+      "condition": "new",
+      "price": 32432.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS Kuro",
+      "vin": "3MVDMBCLXTM249428",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/a32243fda87c.html",
+      "condition": "new",
+      "price": 37332.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS Kuro",
+      "vin": "3MVDMBCL2TM247883",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/97772d754ce9.html",
+      "condition": "new",
+      "price": 37032.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA9V0257295",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/6673d6a4c5cf.html",
+      "condition": "new",
+      "price": 45832.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCL6TM250012",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/af8c1c80a9fe.html",
+      "condition": "new",
+      "price": 35332.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GX",
+      "vin": "3MVDMBBL6TM253106",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/7c08d9ebd041.html",
+      "condition": "new",
+      "price": 31932.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCLXTM249848",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/0c60221b9123.html",
+      "condition": "new",
+      "price": 35232.0,
       "price_currency": "CAD"
     },
     {
@@ -1573,28 +1501,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda3 Sport GT Turbo",
-      "vin": "JM1BPBMYXT1874015",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/99bea1e4c922.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GT Turbo",
-      "condition": "new",
-      "price": 41982.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GT",
-      "vin": "JM1BPBML2T1876524",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/26e14f5225ef.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GT",
-      "condition": "new",
-      "price": 39332.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda3 Sport GS",
       "vin": "JM1BPBLL0T1878659",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/1fdc498cb6aa.html",
@@ -1749,6 +1655,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Mazda3 Sport GX",
+      "vin": "JM1BPAKL3T1892700",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/c7ece5eae7bc.html",
+      "year": 2026,
+      "make": "Mazda3",
+      "model": "Sport GX",
+      "condition": "new",
+      "price": 28532.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Mazda3 Sport GS",
       "vin": "JM1BPALL2T1892038",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/b5b221a96efb.html",
@@ -1812,6 +1729,17 @@
       "model": "GS",
       "condition": "new",
       "price": 32582.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda3 GS",
+      "vin": "3MZBPACL7TM515267",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/990f3cfdfa69.html",
+      "year": 2026,
+      "make": "Mazda3",
+      "model": "GS",
+      "condition": "new",
+      "price": 30382.0,
       "price_currency": "CAD"
     },
     {
@@ -1926,17 +1854,6 @@
     },
     {
       "name": "2026 Mazda3 GX",
-      "vin": "3MZBPABL4TM516314",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/cd10556815ac.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GX",
-      "condition": "new",
-      "price": 28082.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 GX",
       "vin": "3MZBPABL3TM515932",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/e028f95df40f.html",
       "year": 2026,
@@ -2025,8 +1942,8 @@
     },
     {
       "name": "2026 Mazda3 Sport GX",
-      "vin": "JM1BPAKL4T1910587",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/eb8a2e24863a.html",
+      "vin": "JM1BPAKL9T1910410",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/4b65e9158523.html",
       "year": 2026,
       "make": "Mazda3",
       "model": "Sport GX",
@@ -2035,14 +1952,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda3 Sport GX",
-      "vin": "JM1BPAKL9T1910410",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/4b65e9158523.html",
+      "name": "2026 Mazda3 GS",
+      "vin": "JM1BPBCL0T1877138",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/6a58cbe70478.html",
       "year": 2026,
+      "make": "Mazda3",
+      "model": "GS",
+      "condition": "new",
+      "price": 34582.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda3 Sport GS",
+      "vin": "JM1BPALL5V1918036",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/83ae5ce46e48.html",
+      "year": 2027,
+      "make": "Mazda3",
+      "model": "Sport GS",
+      "condition": "new",
+      "price": 32532.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda3 Sport GX",
+      "vin": "JM1BPAKL2V1918352",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/new/21b49661e5ed.html",
+      "year": 2027,
       "make": "Mazda3",
       "model": "Sport GX",
       "condition": "new",
-      "price": 28532.0,
+      "price": 29832.0,
       "price_currency": "CAD"
     }
   ]
