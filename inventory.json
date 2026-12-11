@@ -1,6 +1,6 @@
 {
   "dealership": "Metrotown Mazda",
-  "generated_at": "2026-12-10T04:58:55",
+  "generated_at": "2026-12-11T01:24:34",
   "vehicle_count": 223,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -1380,17 +1380,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ram RAM 1500 Classic Quad Cab 4x4 (DS)",
-      "vin": "1C6RR7FG8NS248381",
-      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/67751e989663.html",
-      "year": 2022,
-      "make": "Ram",
-      "model": "RAM 1500 Classic Quad Cab 4x4 (DS)",
-      "condition": "used",
-      "price": 27498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Mazda Mazda3",
       "vin": "3MZBPBDM9PM358974",
       "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/1bb9062d632b.html",
@@ -1454,6 +1443,17 @@
       "model": "CX-50",
       "condition": "used",
       "price": 35603.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-30",
+      "vin": "3MVDMBCM7RM619297",
+      "url": "https://willyml1979-dotcom.github.io/metrotown-mazda-mirror/used/ec62b7afc725.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 28603.0,
       "price_currency": "CAD"
     },
     {
